@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>index</title>
+    <style>
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            color:#a52a2a;
+            padding: 20px;
+        }
+        h1{
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-align: left;
+            color:#8a2be2;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="titulo">titulo</h1>
+    <p id="contador">0</p>
+    <button id="boton">Me gusta</button>
+
+    <script>
+        // aquí hablamos con el robot
+        // alert("Hola casa" + "Saih atiende");
+        // console.log("Esto es un secreto");
+        // console.log("resultado " + (5+3));
+
+        // let nombre="Ana";
+        // let likes=0;
+
+        // likes += 1;
+        // console.log(nombre + " tiene " + likes + " likes");
+
+        // likes += 1;
+        // console.log(nombre + " tiene " + likes + " likes");
+
+        let boton = document.querySelector("#boton");
+        console.log(boton);
+
+        boton.addEventListener("click", 
+        function()
+        {
+            alert("Ding Dong");
+        });
+    </script>
+</body>
+</html>
